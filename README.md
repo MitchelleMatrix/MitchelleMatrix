@@ -1,12 +1,12 @@
-## Hi there 👋
-Welcome to My Corner of the Internet 🚀
-Who Am I?
-I'm Mitchell, a passionate IT student on a journey through code and creativity. Whether it's Data Structures, Algorithms, or turning logic into magic, I thrive on making things work (and debugging when they don't)
+## Hi 👋
+Welcome to My Corner of GitHub 
+Who am I?
+I'm Mitchell, an IT student on a journey through code and creativity. I thrive on making things work (and debugging when they don't)
 Beyond Code 💡
 When I’m not immersed in a terminal, you’ll find me:
 📷 Capturing memories with my niece and nephew
-✍️ Writing in creative calligraphy
-📚 Exploring the depths of discrete mathematics (and questioning my life choices)
+Writing in creative calligraphy
+📚 Exploring courses ya IT (and questioning my life choices)
 🎮 Occasionally watching my laptop overheat from Roblox
 
 Let’s Connect! 🌍
